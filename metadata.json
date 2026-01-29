@@ -1,0 +1,5 @@
+{
+  "name": "KoboForm Builder & Simulator",
+  "description": "A bilingual (French/Arabic) tool to design educational forms, simulate student interfaces, and generate valid XLSForm structures for KoboToolbox.",
+  "requestFramePermissions": []
+}
